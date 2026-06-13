@@ -80,7 +80,7 @@ Each affiliate page should be represented by a structured record before page ren
   "seo": {
     "title": "My Honest Kikoff Review: What Helped Me and What to Know First",
     "description": "A plain-English Kikoff review based on real experience, including what it does, who it may help, referral disclosure, pros, cons, and things to check before signing up.",
-    "canonicalUrl": "TODO_AFTER_DEPLOYMENT"
+    "canonicalUrl": "https://affiliates.example.com/kikoff-review"
   },
   "riskNotes": [
     "Credit results vary by person.",
